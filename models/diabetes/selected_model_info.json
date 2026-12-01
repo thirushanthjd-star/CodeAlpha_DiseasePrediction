@@ -1,0 +1,24 @@
+{
+    "disease": "Diabetes",
+    "selected_model": "Logistic Regression",
+    "model_file": "selected_model.joblib",
+    "selection_method": "Highest mean ROC-AUC from 5-fold stratified cross-validation on training data. F1-score and accuracy were used as secondary tie-breakers.",
+    "cross_validation": {
+        "roc_auc_mean": 0.8433637873754153,
+        "roc_auc_std": 0.018549552071526722,
+        "accuracy_mean": 0.7882313741170198,
+        "f1_mean": 0.6545454545454545
+    },
+    "test_set_used_for_selection": false,
+    "dataset": "Pima Indians Diabetes Dataset",
+    "dataset_records": 768,
+    "training_records": 614,
+    "testing_records": 154,
+    "limitations": [
+        "Educational and research use only.",
+        "Not a medical diagnostic tool.",
+        "The dataset represents women aged 21 and above from the Pima population.",
+        "Performance may not generalize to other populations.",
+        "Model probabilities are not calibrated clinical risks."
+    ]
+}

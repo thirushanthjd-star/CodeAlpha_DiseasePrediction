@@ -1,0 +1,24 @@
+{
+    "selected_model": "Logistic Regression",
+    "saved_model_file": "selected_model.joblib",
+    "selection_method": "Highest mean ROC-AUC from 5-fold stratified cross-validation on training data",
+    "cross_validation": {
+        "accuracy_mean": 0.8471088435374149,
+        "precision_mean": 0.8767529146045769,
+        "recall_mean": 0.783399209486166,
+        "f1_mean": 0.8245007436109558,
+        "roc_auc_mean": 0.9024931590148981,
+        "roc_auc_std": 0.01443995119614911
+    },
+    "held_out_test_evaluation": {
+        "accuracy": 0.8852459016393442,
+        "precision": 0.8387096774193549,
+        "recall_sensitivity": 0.9285714285714286,
+        "specificity": 0.8484848484848485,
+        "f1_score": 0.8813559322033898,
+        "roc_auc": 0.9664502164502166,
+        "false_negatives": 2
+    },
+    "selection_note": "The held-out test results are recorded for reporting and were not used to rank the models.",
+    "usage_limitation": "Educational and research purposes only. Not intended for clinical diagnosis."
+}

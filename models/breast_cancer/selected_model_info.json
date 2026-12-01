@@ -1,0 +1,29 @@
+{
+    "disease": "Breast Cancer",
+    "dataset": "Breast Cancer Wisconsin (Diagnostic)",
+    "selected_model": "Logistic Regression",
+    "selection_metric": "Mean ROC-AUC",
+    "selection_method": "Stratified 5-Fold Cross-Validation",
+    "training_records": 455,
+    "testing_records": 114,
+    "input_features": 30,
+    "target_encoding": {
+        "0": "Benign",
+        "1": "Malignant"
+    },
+    "test_set_used_for_selection": false,
+    "cross_validation_metrics": {
+        "model": "Logistic Regression",
+        "accuracy_mean": 0.9736263736263737,
+        "accuracy_std": 0.014906219743132443,
+        "precision_mean": 0.9771428571428572,
+        "precision_std": 0.027994168488950616,
+        "recall_mean": 0.9529411764705882,
+        "recall_std": 0.03989605872426629,
+        "f1_mean": 0.9640480895915677,
+        "f1_std": 0.020700447685741707,
+        "roc_auc_mean": 0.9957688338493291,
+        "roc_auc_std": 0.004665698474904977
+    },
+    "model_file": "selected_model.joblib"
+}
